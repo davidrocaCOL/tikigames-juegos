@@ -11,16 +11,16 @@
     "portada": ""
   },
   "dragonrace": {
-    "version": "0.1.4",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.4/dragonrace-0.1.4.tikijuego",
-    "sha256": "eae3fc934accdf08e9627e05b7270a7f0cd46e1089e544f866c64359025ea676",
-    "peso": 7674557,
-    "publicado": "2026-11-29T02:22:56.711Z",
+    "version": "0.1.5",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.5/dragonrace-0.1.5.tikijuego",
+    "sha256": "c733f79718df965c73e90399873b08e834fc2e84d8a9245a5d7c43297aa963c0",
+    "peso": 7675372,
+    "publicado": "2026-11-29T18:26:21.321Z",
     "estreno": "2026-11-28T23:59:40.438Z",
     "nombre": "Dragon Race",
     "texto": "Carrera de dragones en 3D por países. Cada país vuela con su dragón por aros a través de ocho paisajes: mar, acantilados, cascadas, tormenta, volcán, desierto, montañas nevadas e islas flotantes. Los regalos los impulsan con poderes de dragón; gana el país que más aros cruza cuando se acaba el reloj.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.4/portada-dragonrace-0.1.4.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.4/portada-dragonrace-0.1.4.webm",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.5/portada-dragonrace-0.1.5.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.5/portada-dragonrace-0.1.5.webm",
     "datosViejos": []
   }
 }
