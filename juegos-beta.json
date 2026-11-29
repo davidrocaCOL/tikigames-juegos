@@ -9,5 +9,18 @@
     "nombre": "Kingdom War",
     "texto": "Batalla de países en un mapa enorme: cada reino tiene su castillo y los regalos del directo mandan espadachines, tanques, aviones y misiles contra los demás. Gana el último reino en pie.",
     "portada": ""
+  },
+  "dragonrace": {
+    "version": "0.1.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.0/dragonrace-0.1.0.tikijuego",
+    "sha256": "7000febf844311d48230d970663d126aa28c4a49bbf9a4531a7126b631016de3",
+    "peso": 7661478,
+    "publicado": "2026-11-28T23:59:40.438Z",
+    "estreno": "2026-11-28T23:59:40.438Z",
+    "nombre": "Dragon Race",
+    "texto": "Carrera de dragones en 3D por países. Cada país vuela con su dragón por aros a través de ocho paisajes: mar, acantilados, cascadas, tormenta, volcán, desierto, montañas nevadas e islas flotantes. Los regalos los impulsan con poderes de dragón; gana el país que más aros cruza cuando se acaba el reloj.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.0/portada-dragonrace-0.1.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v0.1.0/portada-dragonrace-0.1.0.webm",
+    "datosViejos": []
   }
 }
