@@ -259,16 +259,16 @@
     "datosViejos": []
   },
   "stairstoheaven": {
-    "version": "1.0.4",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/stairstoheaven-v1.0.4/stairstoheaven-1.0.4.tikijuego",
-    "sha256": "06cac791d1d2cf0ccd9aef3603e3775de2c9070362205a369236ed3d4b687d03",
-    "peso": 126613774,
-    "publicado": "2026-12-02T21:53:31.195Z",
+    "version": "1.0.5",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/stairstoheaven-v1.0.5/stairstoheaven-1.0.5.tikijuego",
+    "sha256": "e2285e652e893c724b8abbc4448f01bc59a73ac031a96e653f158b2dd76d53e6",
+    "peso": 126614424,
+    "publicado": "2026-12-02T22:42:37.204Z",
     "estreno": "2026-11-23T07:46:19.595Z",
     "nombre": "Stairs to Heaven",
     "texto": "Escalera al cielo: los regalos de los buenos te suben escalones y los de los malos te bajan.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/stairstoheaven-v1.0.4/portada-stairstoheaven-1.0.4.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/stairstoheaven-v1.0.4/portada-stairstoheaven-1.0.4.webm"
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/stairstoheaven-v1.0.5/portada-stairstoheaven-1.0.5.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/stairstoheaven-v1.0.5/portada-stairstoheaven-1.0.5.webm"
   },
   "worldmap3d": {
     "version": "1.0.1",
