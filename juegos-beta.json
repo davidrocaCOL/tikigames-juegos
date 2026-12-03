@@ -11,15 +11,16 @@
     "portada": ""
   },
   "snowtree": {
-    "version": "0.1.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v0.1.0/snowtree-0.1.0.tikijuego",
-    "sha256": "206c1a55f9a5fb73058c2e49cfc6b5af8d4b35939936d2c3a32de46464a54055",
-    "peso": 4304426,
-    "publicado": "2026-12-03T02:21:01.066Z",
+    "version": "0.1.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v0.1.1/snowtree-0.1.1.tikijuego",
+    "sha256": "e5bb414f15a376de25b5be5ab3169cdd06fc77f98a934ac5f5cfaf2ecf54976a",
+    "peso": 4307082,
+    "publicado": "2026-12-03T07:26:23.460Z",
     "estreno": "2026-12-03T02:21:01.067Z",
     "nombre": "Snow Tree",
     "texto": "Un planeta nevado de bloques: cada país hace crecer su árbol de Navidad, capa a capa, con luces, bolas y adornos de su tierra. Gana la ronda el árbol más grande.",
-    "portada": "",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v0.1.1/portada-snowtree-0.1.1.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v0.1.1/portada-snowtree-0.1.1.webm",
     "datosViejos": []
   }
 }
