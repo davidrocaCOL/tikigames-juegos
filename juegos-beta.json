@@ -9,5 +9,17 @@
     "nombre": "Kingdom War",
     "texto": "Batalla de países en un mapa enorme: cada reino tiene su castillo y los regalos del directo mandan espadachines, tanques, aviones y misiles contra los demás. Gana el último reino en pie.",
     "portada": ""
+  },
+  "snowtree": {
+    "version": "0.1.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v0.1.0/snowtree-0.1.0.tikijuego",
+    "sha256": "206c1a55f9a5fb73058c2e49cfc6b5af8d4b35939936d2c3a32de46464a54055",
+    "peso": 4304426,
+    "publicado": "2026-12-03T02:21:01.066Z",
+    "estreno": "2026-12-03T02:21:01.067Z",
+    "nombre": "Snow Tree",
+    "texto": "Un planeta nevado de bloques: cada país hace crecer su árbol de Navidad, capa a capa, con luces, bolas y adornos de su tierra. Gana la ronda el árbol más grande.",
+    "portada": "",
+    "datosViejos": []
   }
 }
