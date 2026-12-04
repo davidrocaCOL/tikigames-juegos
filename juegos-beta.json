@@ -24,16 +24,16 @@
     "datosViejos": []
   },
   "worldmapblocks": {
-    "version": "0.1.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.0/worldmapblocks-0.1.0.tikijuego",
-    "sha256": "07941e5625f738feb6361ebdf9755206739df8fbfd33ede7aee16c415201a4aa",
-    "peso": 4827199,
-    "publicado": "2026-12-04T07:04:11.064Z",
+    "version": "0.1.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.1/worldmapblocks-0.1.1.tikijuego",
+    "sha256": "45a2f8856465f2ee8664277f12a174e6e5a46089e33787249fc6ef0cb6ef00ec",
+    "peso": 4828752,
+    "publicado": "2026-12-04T08:08:18.358Z",
     "estreno": "2026-12-04T07:04:11.065Z",
     "nombre": "World Map Blocks",
     "texto": "Un mundo hecho de bloques: cada país sube bloque a bloque y arriba sale la foto de quien puso la última capa. Gana la ronda el que más metros tenga.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.0/portada-worldmapblocks-0.1.0.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.0/portada-worldmapblocks-0.1.0.webm",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.1/portada-worldmapblocks-0.1.1.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.1/portada-worldmapblocks-0.1.1.webm",
     "datosViejos": []
   }
 }
