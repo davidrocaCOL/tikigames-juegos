@@ -35,5 +35,18 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.2/portada-worldmapblocks-0.1.2.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmapblocks-v0.1.2/portada-worldmapblocks-0.1.2.webm",
     "datosViejos": []
+  },
+  "snowski": {
+    "version": "0.1.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowski-v0.1.0/snowski-0.1.0.tikijuego",
+    "sha256": "03ea79e52202f91dbc60262d4a079182c3a87cbe747891f0e017de08133bb8d2",
+    "peso": 3145982,
+    "publicado": "2026-12-06T20:05:18.378Z",
+    "estreno": "2026-12-06T20:05:18.379Z",
+    "nombre": "Snow Ski",
+    "texto": "Carrera de esquí en 3D por países, bajando una montaña nevada. Cada regalo empuja al esquiador de su país con un poder: cohetes, un reno, una lluvia de billetes, el trineo de Papá Noel o una tormenta de nieve. Cada arco de luz que pasa es un punto; gana el país con más puntos cuando se acaba el reloj.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowski-v0.1.0/portada-snowski-0.1.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowski-v0.1.0/portada-snowski-0.1.0.webm",
+    "datosViejos": []
   }
 }
