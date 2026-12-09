@@ -295,5 +295,18 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v1.0.1/portada-dragonrace-1.0.1.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/dragonrace-v1.0.1/portada-dragonrace-1.0.1.webm",
     "datosViejos": []
+  },
+  "snowtree": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v1.0.0/snowtree-1.0.0.tikijuego",
+    "sha256": "eeaaee9259ea61160d08332c8507203267c16472bf4e77d75f309a380ad97af2",
+    "peso": 4316269,
+    "publicado": "2026-12-09T19:07:55.316Z",
+    "estreno": "2026-12-09T19:07:55.317Z",
+    "nombre": "Snow Tree",
+    "texto": "Un planeta nevado de bloques: cada país hace crecer su árbol de Navidad, capa a capa, con luces, bolas y adornos de su tierra. Gana la ronda el árbol más grande.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v1.0.0/portada-snowtree-1.0.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/snowtree-v1.0.0/portada-snowtree-1.0.0.webm",
+    "datosViejos": []
   }
 }
