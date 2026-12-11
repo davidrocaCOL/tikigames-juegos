@@ -37,15 +37,15 @@
     "datosViejos": []
   },
   "fireworksnight": {
-    "version": "0.1.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.0/fireworksnight-0.1.0.tikijuego",
-    "sha256": "6b5d3ba28cfa717f93921d50a0af95374486471dd6bff9d3fec9cf1c35955382",
-    "peso": 7062454,
-    "publicado": "2026-12-10T22:07:54.013Z",
+    "version": "0.1.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.1/fireworksnight-0.1.1.tikijuego",
+    "sha256": "065fa58e2d9b5a9408a91f09b4aa9313f43eaba29b50793b1010336e09e50c06",
+    "peso": 7068439,
+    "publicado": "2026-12-11T05:54:31.378Z",
     "estreno": "2026-12-10T22:07:54.014Z",
     "nombre": "Fireworks Night",
     "texto": "Fuegos artificiales en 3D por países, en una bahía de noche. Cada país tiene su barcaza y cada regalo lanza sus fuegos con sus colores: peonías, crisantemos, una palmera dorada, su bandera dibujada con chispas en el cielo, una cascada de oro o una supernova gigante. Cada moneda vale 10 puntos; gana el país con más puntos cuando suena la campanada de medianoche.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.0/portada-fireworksnight-0.1.0.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.1/portada-fireworksnight-0.1.1.jpg",
     "datosViejos": []
   }
 }
