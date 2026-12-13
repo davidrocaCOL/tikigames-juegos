@@ -49,16 +49,16 @@
     "datosViejos": []
   },
   "superlimpio": {
-    "version": "0.1.1",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.1/superlimpio-0.1.1.tikijuego",
-    "sha256": "7e3d52a15c7c88805649b2193dd11e4def79e0d83c5c85e67685e893ea67a257",
-    "peso": 15301329,
-    "publicado": "2026-12-13T00:07:56.264Z",
+    "version": "0.1.2",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.2/superlimpio-0.1.2.tikijuego",
+    "sha256": "55b90eaf69e4117f883d399d88de8ad05931b0e816904aa54fc867846f80c04f",
+    "peso": 15301061,
+    "publicado": "2026-12-13T00:40:56.774Z",
     "estreno": "2026-12-13T00:04:17.046Z",
     "nombre": "Mega Mop",
     "texto": "Un supermercado de Navidad que los malos llenan de barro y un duende limpia con su fregona: lo manejas tú. Cada regalo de los malos ensucia (la papelera que revienta, la estantería, el carrito desbocado, el camión, la avalancha, el meteoro que viene del espacio) y cada regalo de los buenos limpia (robotitos, fregadora, tornado, rayo de luz, satélite). Arriba, el barro que queda en millones: a cero, win de la limpieza.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.1/portada-superlimpio-0.1.1.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.1/portada-superlimpio-0.1.1.webm",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.2/portada-superlimpio-0.1.2.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.2/portada-superlimpio-0.1.2.webm",
     "datosViejos": []
   }
 }
