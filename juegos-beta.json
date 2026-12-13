@@ -47,5 +47,18 @@
     "texto": "Fuegos artificiales en 3D por países, en una bahía de noche. Cada país tiene su barcaza y cada regalo lanza sus fuegos con sus colores: peonías, crisantemos, una palmera dorada, su bandera dibujada con chispas en el cielo, una cascada de oro o una supernova gigante. Cada moneda vale 10 puntos; gana el país con más puntos cuando suena la campanada de medianoche.",
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.1/portada-fireworksnight-0.1.1.jpg",
     "datosViejos": []
+  },
+  "superlimpio": {
+    "version": "0.1.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.0/superlimpio-0.1.0.tikijuego",
+    "sha256": "5dd44c1e39febead6ef516e094ec2b1f465b766108badeb9170423e8c67b4c79",
+    "peso": 15300045,
+    "publicado": "2026-12-13T00:04:17.045Z",
+    "estreno": "2026-12-13T00:04:17.046Z",
+    "nombre": "Mega Mop",
+    "texto": "Un supermercado de Navidad que los malos llenan de barro y un duende limpia con su fregona: lo manejas tú. Cada regalo de los malos ensucia (la papelera que revienta, la estantería, el carrito desbocado, el camión, la avalancha, el meteoro que viene del espacio) y cada regalo de los buenos limpia (robotitos, fregadora, tornado, rayo de luz, satélite). Arriba, el barro que queda en millones: a cero, win de la limpieza.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.0/portada-superlimpio-0.1.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v0.1.0/portada-superlimpio-0.1.0.webm",
+    "datosViejos": []
   }
 }
