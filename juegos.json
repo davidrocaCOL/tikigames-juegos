@@ -321,5 +321,18 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v1.0.1/portada-superlimpio-1.0.1.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/superlimpio-v1.0.1/portada-superlimpio-1.0.1.webm",
     "datosViejos": []
+  },
+  "rascacielos": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/rascacielos-v1.0.0/rascacielos-1.0.0.tikijuego",
+    "sha256": "9b3dbc231c56ce3a09dfe9c56d36a21b0dfd3b1275dfcfa84dee71dfd92064ca",
+    "peso": 6749299,
+    "publicado": "2026-12-15T23:48:54.656Z",
+    "estreno": "2026-12-15T23:48:54.657Z",
+    "nombre": "Skyline Wash",
+    "texto": "Una torre de lujo que los malos ensucian y tú limpias desde la góndola con la hidrolavadora: la manejas tú. Cada regalo de los malos ensucia (palomas, grafiti con su nombre, el camión de barro, la alcantarilla de hollín, la avioneta de barro, la tormenta de polvo) y cada regalo de los buenos limpia (robotito limpiacristales, compañero en cuerda, dron lavador, camión de bomberos, helicóptero cisterna, la cascada del depósito). Arriba, la mugre que queda en millones: a cero, win de la limpieza.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/rascacielos-v1.0.0/portada-rascacielos-1.0.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/rascacielos-v1.0.0/portada-rascacielos-1.0.0.webm",
+    "datosViejos": []
   }
 }
