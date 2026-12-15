@@ -49,16 +49,16 @@
     "datosViejos": []
   },
   "peluqueria": {
-    "version": "0.2.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.0/peluqueria-0.2.0.tikijuego",
-    "sha256": "1079ff6040df1639e29f2cb1081955648c4cad72555d042e2e5a560336850256",
-    "peso": 25324775,
-    "publicado": "2026-12-15T08:02:48.897Z",
+    "version": "0.2.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.1/peluqueria-0.2.1.tikijuego",
+    "sha256": "41c3ce1c238924ae0b75bcee330f740c1223daadc7ca0998926060f9418db141",
+    "peso": 25323929,
+    "publicado": "2026-12-15T08:07:16.030Z",
     "estreno": "2026-12-15T02:42:18.024Z",
     "nombre": "Barber Battle",
     "texto": "Una barbería en 3D de buenos contra malos. Los buenos le cortan el pelo al cliente con tijeras, la maquinita, un enjambre de tijeras, la Rapadora que baja del techo o un tornado de tijeras; los malos se lo hacen crecer a golpes cómicos: capón, bofetada, batazo, sartenazo, un mazo gigante o una lluvia de golpes con yunque. El pelo crece y se corta de verdad, mechón a mechón. Las tijeras las llevas tú. Arriba, los pelos que le quedan: a cero, win de los buenos; y si nadie corta, la melena crece sin tope, hasta el suelo.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.0/portada-peluqueria-0.2.0.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.0/portada-peluqueria-0.2.0.webm",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.1/portada-peluqueria-0.2.1.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.1/portada-peluqueria-0.2.1.webm",
     "datosViejos": []
   },
   "rascacielos": {
