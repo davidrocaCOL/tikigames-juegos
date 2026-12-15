@@ -60,18 +60,5 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.1/portada-peluqueria-0.2.1.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.2.1/portada-peluqueria-0.2.1.webm",
     "datosViejos": []
-  },
-  "rascacielos": {
-    "version": "0.1.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/rascacielos-v0.1.0/rascacielos-0.1.0.tikijuego",
-    "sha256": "b179647f8d2faac22a2e2ffa6eff991055b7a4c2c0f0e4cfd3f92cbe2babb89b",
-    "peso": 6747801,
-    "publicado": "2026-12-15T08:05:57.844Z",
-    "estreno": "2026-12-15T08:05:57.845Z",
-    "nombre": "Skyline Wash",
-    "texto": "Una torre de lujo que los malos ensucian y tú limpias desde la góndola con la hidrolavadora: la manejas tú. Cada regalo de los malos ensucia (palomas, grafiti con su nombre, el camión de barro, la alcantarilla de hollín, la avioneta de barro, la tormenta de polvo) y cada regalo de los buenos limpia (robotito limpiacristales, compañero en cuerda, dron lavador, camión de bomberos, helicóptero cisterna, la cascada del depósito). Arriba, la mugre que queda en millones: a cero, win de la limpieza.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/rascacielos-v0.1.0/portada-rascacielos-0.1.0.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/rascacielos-v0.1.0/portada-rascacielos-0.1.0.webm",
-    "datosViejos": []
   }
 }
