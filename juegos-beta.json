@@ -47,5 +47,18 @@
     "texto": "Fuegos artificiales en 3D por países, en una bahía de noche. Cada país tiene su barcaza y cada regalo lanza sus fuegos con sus colores: peonías, crisantemos, una palmera dorada, su bandera dibujada con chispas en el cielo, una cascada de oro o una supernova gigante. Cada moneda vale 10 puntos; gana el país con más puntos cuando suena la campanada de medianoche.",
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.1/portada-fireworksnight-0.1.1.jpg",
     "datosViejos": []
+  },
+  "peluqueria": {
+    "version": "0.1.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.1.0/peluqueria-0.1.0.tikijuego",
+    "sha256": "e4af913ea5d958c40e81bbfacc5b928ca53848f2846cdb62ea016669f82c8430",
+    "peso": 25271956,
+    "publicado": "2026-12-15T02:42:18.024Z",
+    "estreno": "2026-12-15T02:42:18.024Z",
+    "nombre": "Barber Battle",
+    "texto": "Una barbería en 3D de buenos contra malos. Los buenos le cortan el pelo al cliente con tijeras, la maquinita, un enjambre de tijeras, la Rapadora que baja del techo o un tornado de tijeras; los malos se lo hacen crecer a golpes cómicos: capón, bofetada, batazo, sartenazo, un mazo gigante o una lluvia de golpes con yunque. El pelo crece y se corta de verdad, mechón a mechón. Las tijeras las llevas tú. Arriba, los pelos que le quedan: a cero, win de los buenos; y si nadie corta, la melena crece sin tope, hasta el suelo.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.1.0/portada-peluqueria-0.1.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v0.1.0/portada-peluqueria-0.1.0.webm",
+    "datosViejos": []
   }
 }
