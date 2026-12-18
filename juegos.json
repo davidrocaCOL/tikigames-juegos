@@ -347,5 +347,18 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v1.0.0/portada-peluqueria-1.0.0.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/peluqueria-v1.0.0/portada-peluqueria-1.0.0.webm",
     "datosViejos": []
+  },
+  "tikidoom": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikidoom-v1.0.0/tikidoom-1.0.0.tikijuego",
+    "sha256": "c1d3815e9146e62bea0842a80b23f4908cdcd0511cc5ff997e08023c0503698e",
+    "peso": 13114876,
+    "publicado": "2026-12-18T03:28:51.519Z",
+    "estreno": "2026-12-18T03:28:51.519Z",
+    "nombre": "Tiki Doom",
+    "texto": "Una torre en espiral hasta las nubes que subes tú, saltando de plataforma en plataforma. Cada regalo de los héroes trae a su personaje con su poder y su cinemática y te lanza hacia arriba; cada regalo de los villanos te tira hacia abajo. Arriba, aguanta la cuenta atrás y la win es tuya.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikidoom-v1.0.0/portada-tikidoom-1.0.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikidoom-v1.0.0/portada-tikidoom-1.0.0.webm",
+    "datosViejos": []
   }
 }
