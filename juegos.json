@@ -362,16 +362,16 @@
     "datosViejos": []
   },
   "worldmaprealistic": {
-    "version": "1.0.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmaprealistic-v1.0.0/worldmaprealistic-1.0.0.tikijuego",
-    "sha256": "2652ac3c593b88bf09c8812b46d7cc637da2691227fa21f1887ea32f5d30087b",
-    "peso": 6361447,
-    "publicado": "2026-12-19T19:00:02.981Z",
+    "version": "1.0.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmaprealistic-v1.0.1/worldmaprealistic-1.0.1.tikijuego",
+    "sha256": "0e88c7d46c58344850ac958ec6dcefadd63e1ede8e5bf47e8bd740f5c06552b1",
+    "peso": 6378694,
+    "publicado": "2026-12-19T21:09:01.445Z",
     "estreno": "2026-12-19T19:00:02.981Z",
     "nombre": "Tiki World Map Realistic",
     "texto": "El mundo real en 100 zonas: cada país lo conquista a punta de regalos con tanques, barcos, misiles y aviones, y con el mundo entero tiene que aguantar 60 segundos con su escudo.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmaprealistic-v1.0.0/portada-worldmaprealistic-1.0.0.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmaprealistic-v1.0.0/portada-worldmaprealistic-1.0.0.webm",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmaprealistic-v1.0.1/portada-worldmaprealistic-1.0.1.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/worldmaprealistic-v1.0.1/portada-worldmaprealistic-1.0.1.webm",
     "datosViejos": []
   }
 }
