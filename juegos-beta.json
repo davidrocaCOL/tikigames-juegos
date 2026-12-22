@@ -47,18 +47,5 @@
     "texto": "Fuegos artificiales en 3D por países, en una bahía de noche. Cada país tiene su barcaza y cada regalo lanza sus fuegos con sus colores: peonías, crisantemos, una palmera dorada, su bandera dibujada con chispas en el cielo, una cascada de oro o una supernova gigante. Cada moneda vale 10 puntos; gana el país con más puntos cuando suena la campanada de medianoche.",
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/fireworksnight-v0.1.2/portada-fireworksnight-0.1.2.jpg",
     "datosViejos": []
-  },
-  "tikiwizards": {
-    "version": "0.1.3",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v0.1.3/tikiwizards-0.1.3.tikijuego",
-    "sha256": "ba0f2830e59f24601ba260725bd8f1d4b2b094a70e2f91a1f13034269992f346",
-    "peso": 36150006,
-    "publicado": "2026-12-22T20:21:45.245Z",
-    "estreno": "2026-12-22T03:35:50.183Z",
-    "nombre": "Tiki Wizards",
-    "texto": "Un camino de piedra que sube del bosque tenebroso, entre montañas, hasta lo alto de un castillo de magos. Cada regalo de los magos buenos trae a su mago con su hechizo y te lanza hacia arriba; cada regalo de los magos oscuros te tira hacia abajo. Arriba, aguanta la cuenta atrás y la win es tuya.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v0.1.3/portada-tikiwizards-0.1.3.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v0.1.3/portada-tikiwizards-0.1.3.webm",
-    "datosViejos": []
   }
 }
