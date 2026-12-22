@@ -49,11 +49,11 @@
     "datosViejos": []
   },
   "tikiwizards": {
-    "version": "0.1.1",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v0.1.1/tikiwizards-0.1.1.tikijuego",
-    "sha256": "c70739843d43bf847ad2849f52bd68e0e0d330acebac750bd5e646890eacaa8b",
-    "peso": 36077708,
-    "publicado": "2026-12-22T03:44:24.435Z",
+    "version": "0.1.2",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v0.1.2/tikiwizards-0.1.2.tikijuego",
+    "sha256": "b935f531ac823dbfb6e9665380fcde0e8f5fbb0742251a5703e78623a18e4024",
+    "peso": 36112264,
+    "publicado": "2026-12-22T04:20:33.263Z",
     "estreno": "2026-12-22T03:35:50.183Z",
     "nombre": "Tiki Wizards",
     "texto": "Un camino de piedra que sube del bosque tenebroso, entre montañas, hasta lo alto de un castillo de magos. Cada regalo de los magos buenos trae a su mago con su hechizo y te lanza hacia arriba; cada regalo de los magos oscuros te tira hacia abajo. Arriba, aguanta la cuenta atrás y la win es tuya.",
