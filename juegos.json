@@ -386,5 +386,17 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v1.0.0/portada-tikiwizards-1.0.0.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwizards-v1.0.0/portada-tikiwizards-1.0.0.webm",
     "datosViejos": []
+  },
+  "tikiwrap": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwrap-v1.0.0/tikiwrap-1.0.0.tikijuego",
+    "sha256": "85d88cf9a3d9a93ca514fae33ea51116df5889c85bd45dd2657d3e833b5bf4c4",
+    "peso": 5048297,
+    "publicado": "2026-12-23T02:07:31.381Z",
+    "estreno": "2026-12-23T02:07:31.381Z",
+    "nombre": "Tiki Wrap",
+    "texto": "Dos manos de fantasma envuelven un regalo por segundo. Los malos llenan la cinta de regalos por envolver y los buenos ayudan a empacar. A cero, win de los buenos.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwrap-v1.0.0/portada-tikiwrap-1.0.0.jpg",
+    "datosViejos": []
   }
 }
