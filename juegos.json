@@ -388,15 +388,15 @@
     "datosViejos": []
   },
   "tikiwrap": {
-    "version": "1.0.1",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwrap-v1.0.1/tikiwrap-1.0.1.tikijuego",
-    "sha256": "c6519698f4a87cbd67549e28ef033916a4a82780c8dd1d6e70ee1385bdeb26f0",
-    "peso": 5225387,
-    "publicado": "2026-12-23T03:23:55.407Z",
+    "version": "1.0.2",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwrap-v1.0.2/tikiwrap-1.0.2.tikijuego",
+    "sha256": "8d6da4d63d0f79b0fd6bed49559d6429fac884e34366bc4775fa0aa40e12aab3",
+    "peso": 5086496,
+    "publicado": "2026-12-23T13:52:22.277Z",
     "estreno": "2026-12-23T02:07:31.381Z",
     "nombre": "Tiki Wrap",
     "texto": "Dos manos de fantasma envuelven un regalo por segundo. Los malos llenan la cinta de regalos por envolver y los buenos ayudan a empacar. A cero, win de los buenos.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwrap-v1.0.1/portada-tikiwrap-1.0.1.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiwrap-v1.0.2/portada-tikiwrap-1.0.2.jpg",
     "datosViejos": []
   }
 }
