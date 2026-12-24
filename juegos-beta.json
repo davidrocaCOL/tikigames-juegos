@@ -61,16 +61,16 @@
     "datosViejos": []
   },
   "tikimoon": {
-    "version": "0.1.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v0.1.0/tikimoon-0.1.0.tikijuego",
-    "sha256": "bfe7473bf5a5ceb05860bfab2eb63522667d02d8fabd1f1368bd630eb30a6e2e",
-    "peso": 7811049,
-    "publicado": "2026-12-23T16:22:12.899Z",
+    "version": "0.1.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v0.1.1/tikimoon-0.1.1.tikijuego",
+    "sha256": "ccb7464c4a2e0d546b71072f8a83882168986488a15ac706c68fb8abea09b7dc",
+    "peso": 7811764,
+    "publicado": "2026-12-24T15:41:16.523Z",
     "estreno": "2026-12-23T16:22:12.899Z",
     "nombre": "Tiki Moon",
     "texto": "La Luna no es de nadie: cada país la conquista a punta de regalos con sondas, robots, naves y asteroides, y con la Luna entera tiene que aguantar 60 segundos bajo su cúpula.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v0.1.0/portada-tikimoon-0.1.0.jpg",
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v0.1.0/portada-tikimoon-0.1.0.webm",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v0.1.1/portada-tikimoon-0.1.1.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v0.1.1/portada-tikimoon-0.1.1.webm",
     "datosViejos": []
   }
 }
