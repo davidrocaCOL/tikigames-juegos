@@ -412,5 +412,18 @@
     "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v1.0.0/portada-tikimoon-1.0.0.jpg",
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoon-v1.0.0/portada-tikimoon-1.0.0.webm",
     "datosViejos": []
+  },
+  "tikidino": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikidino-v1.0.0/tikidino-1.0.0.tikijuego",
+    "sha256": "8bc4f0a905d36f2e16e9f585e3506a04c08d10c0ec8c66c1430349b7c5e91f06",
+    "peso": 19929737,
+    "publicado": "2026-12-26T06:09:47.126Z",
+    "estreno": "2026-12-26T06:09:47.126Z",
+    "nombre": "Tiki Dino",
+    "texto": "Un dinosaurio de píxeles corre de su nido a la meta. Cada regalo de los héroes trae a su criatura y lo empuja hacia delante; cada regalo de los villanos lo trae de vuelta. En la meta, aguanta la cuenta atrás y la win es tuya.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikidino-v1.0.0/portada-tikidino-1.0.0.jpg",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikidino-v1.0.0/portada-tikidino-1.0.0.webm",
+    "datosViejos": []
   }
 }
