@@ -454,5 +454,26 @@
     },
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisnowfort-v1.0.1/portada-tikisnowfort-1.0.1.webm",
     "datosViejos": []
+  },
+  "tikiearth": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.0/tikiearth-1.0.0.tikijuego",
+    "sha256": "0ef52d759ceaae81a387a3ab3a9a0ebe224d329e85358c55012c63c5af8084f8",
+    "peso": 16013698,
+    "publicado": "2026-12-27T20:10:39.769Z",
+    "estreno": "2026-12-27T20:10:39.770Z",
+    "nombre": "Tiki Earth",
+    "texto": "El planeta entero gira entre el día y la noche: cada país conquista el mundo a punta de regalos y las ciudades se encienden con los colores de su bandera.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.0/portada-tikiearth-1.0.0.jpg",
+    "filtros": {
+      "clase": "conquista",
+      "paises": "si",
+      "comentar": "elige",
+      "seguir": true,
+      "compartir": true,
+      "alias": "mapa mundo tierra planeta"
+    },
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.0/portada-tikiearth-1.0.0.webm",
+    "datosViejos": []
   }
 }
