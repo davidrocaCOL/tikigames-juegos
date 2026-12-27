@@ -427,15 +427,24 @@
     "datosViejos": []
   },
   "tikisnowfort": {
-    "version": "1.0.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisnowfort-v1.0.0/tikisnowfort-1.0.0.tikijuego",
-    "sha256": "a9bbc8b4a224c154234b3643e7db3e361329980460132a21fa5ed08752d6dc7b",
-    "peso": 3929705,
-    "publicado": "2026-12-26T22:45:40.153Z",
+    "version": "1.0.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisnowfort-v1.0.1/tikisnowfort-1.0.1.tikijuego",
+    "sha256": "3c283354bbf3934f48bd489203320dc0c83bb888174be20cb2e5a57437a4f015",
+    "peso": 3931621,
+    "publicado": "2026-12-27T18:44:14.706Z",
     "estreno": "2026-12-26T22:45:40.153Z",
     "nombre": "Tiki Snowfort",
     "texto": "Guerra de bolas de nieve por países en un pueblo navideño. Cada país tiene su cabaña y sus tres guerreros, y cada regalo es un ataque: bolas de nieve, catapulta, flechas, tornado, metralleta o una tormenta que congela a todos. Gana el país con más puntos.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisnowfort-v1.0.0/portada-tikisnowfort-1.0.0.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisnowfort-v1.0.1/portada-tikisnowfort-1.0.1.jpg",
+    "filtros": {
+      "clase": "batallas",
+      "paises": "si",
+      "comentar": "elige",
+      "seguir": true,
+      "compartir": true,
+      "alias": "bolas nieve navidad snow fort"
+    },
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisnowfort-v1.0.1/portada-tikisnowfort-1.0.1.webm",
     "datosViejos": []
   }
 }
