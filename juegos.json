@@ -498,15 +498,15 @@
     "datosViejos": []
   },
   "tikileague": {
-    "version": "1.0.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikileague-v1.0.0/tikileague-1.0.0.tikijuego",
-    "sha256": "3d223793549bbf79d9f842a4af37f15939b95ea03d443dc9ad5944e27b1cecd5",
-    "peso": 2686255,
-    "publicado": "2026-12-28T21:41:47.187Z",
+    "version": "1.0.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikileague-v1.0.1/tikileague-1.0.1.tikijuego",
+    "sha256": "db0397269d5d8907cab16c6c535203404fe6a49ffb4f14d875de958513546224",
+    "peso": 2701367,
+    "publicado": "2026-12-28T23:45:09.242Z",
     "estreno": "2026-12-28T21:41:47.188Z",
     "nombre": "Tiki League",
     "texto": "Liga de selecciones por eliminación en un estadio de noche. Cada selección tiene su bandera, su tarjeta y su regalo. En cada ronda se quedan fuera las que menos puntos llevan, hasta la gran final.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikileague-v1.0.0/portada-tikileague-1.0.0.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikileague-v1.0.1/portada-tikileague-1.0.1.jpg",
     "filtros": {
       "clase": "batallas",
       "paises": "si",
@@ -515,7 +515,7 @@
       "compartir": true,
       "alias": "liga futbol mundial copa torneo selecciones"
     },
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikileague-v1.0.0/portada-tikileague-1.0.0.webm",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikileague-v1.0.1/portada-tikileague-1.0.1.webm",
     "datosViejos": []
   }
 }
