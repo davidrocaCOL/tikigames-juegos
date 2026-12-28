@@ -456,15 +456,15 @@
     "datosViejos": []
   },
   "tikiearth": {
-    "version": "1.0.1",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.1/tikiearth-1.0.1.tikijuego",
-    "sha256": "af062ea39b64a920f5f6993feff5adf4b34ccfd0005c0942b1e826e7295cc7a3",
-    "peso": 16051176,
-    "publicado": "2026-12-27T23:17:13.125Z",
+    "version": "1.0.2",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.2/tikiearth-1.0.2.tikijuego",
+    "sha256": "c6ecf5c196f76c7021cc3a56ff2a3220ca2d6b04f57a09a137a606b84bdcaf1c",
+    "peso": 16056120,
+    "publicado": "2026-12-28T20:25:02.707Z",
     "estreno": "2026-12-27T20:10:39.770Z",
     "nombre": "Tiki Earth",
     "texto": "El planeta entero gira entre el día y la noche: cada país conquista el mundo a punta de regalos y las ciudades se encienden con los colores de su bandera.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.1/portada-tikiearth-1.0.1.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.2/portada-tikiearth-1.0.2.jpg",
     "filtros": {
       "clase": "conquista",
       "paises": "si",
@@ -473,7 +473,7 @@
       "compartir": true,
       "alias": "mapa mundo tierra planeta"
     },
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.1/portada-tikiearth-1.0.1.webm",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikiearth-v1.0.2/portada-tikiearth-1.0.2.webm",
     "datosViejos": []
   }
 }
