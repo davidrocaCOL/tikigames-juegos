@@ -477,15 +477,15 @@
     "datosViejos": []
   },
   "tikipinewar": {
-    "version": "1.0.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikipinewar-v1.0.0/tikipinewar-1.0.0.tikijuego",
-    "sha256": "43e7e403e8d0e708d7c0b1685fc0e2fc33abbbcb2cef2ffda25f9d9e695e1125",
-    "peso": 6596075,
-    "publicado": "2026-12-28T21:33:22.513Z",
+    "version": "1.0.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikipinewar-v1.0.1/tikipinewar-1.0.1.tikijuego",
+    "sha256": "a889dbae6959394643847e2e59eea6e7dc739126236ba3e71f163061a375ab4b",
+    "peso": 6594930,
+    "publicado": "2026-12-29T19:11:34.157Z",
     "estreno": "2026-12-28T21:33:22.513Z",
     "nombre": "Tiki Pine War",
     "texto": "Todos contra todos en un pino de Navidad enorme: cada espectador es una esfera con su foto y, al acabar el tiempo, quien más puntos suma es la estrella de la punta.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikipinewar-v1.0.0/portada-tikipinewar-1.0.0.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikipinewar-v1.0.1/portada-tikipinewar-1.0.1.jpg",
     "filtros": {
       "clase": "batallas",
       "paises": "no",
@@ -494,7 +494,7 @@
       "compartir": true,
       "alias": "pino arbol árbol navidad esferas bolas guerra pine"
     },
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikipinewar-v1.0.0/portada-tikipinewar-1.0.0.webm",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikipinewar-v1.0.1/portada-tikipinewar-1.0.1.webm",
     "datosViejos": []
   },
   "tikileague": {
