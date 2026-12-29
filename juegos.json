@@ -519,15 +519,15 @@
     "datosViejos": []
   },
   "tikikingdoms": {
-    "version": "1.0.0",
-    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.0.0/tikikingdoms-1.0.0.tikijuego",
-    "sha256": "6969b0e83d1e29581e67418b75c91ca2519a56ce498b2f15b5045c53f3abf0e9",
-    "peso": 23945367,
-    "publicado": "2026-12-29T11:28:10.779Z",
+    "version": "1.0.1",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.0.1/tikikingdoms-1.0.1.tikijuego",
+    "sha256": "447525073d1d98272e60dc26c81273c1bef53180bf365ba931d9b1dcbe43227b",
+    "peso": 24005359,
+    "publicado": "2026-12-29T22:31:23.197Z",
     "estreno": "2026-12-29T11:28:10.780Z",
     "nombre": "Tiki Kingdoms",
     "texto": "Dos reinos, dos castillos y miles de soldados: los regalos invocan lobos, grifos, dragones y un león alado hasta que cae una fortaleza.",
-    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.0.0/portada-tikikingdoms-1.0.0.jpg",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.0.1/portada-tikikingdoms-1.0.1.jpg",
     "filtros": {
       "clase": "batallas",
       "paises": "si",
@@ -535,7 +535,7 @@
       "seguir": true,
       "compartir": true
     },
-    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.0.0/portada-tikikingdoms-1.0.0.webm",
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.0.1/portada-tikikingdoms-1.0.1.webm",
     "datosViejos": []
   }
 }
