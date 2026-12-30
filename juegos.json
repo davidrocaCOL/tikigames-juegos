@@ -537,5 +537,26 @@
     },
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikikingdoms-v1.1.0/portada-tikikingdoms-1.1.0.webm",
     "datosViejos": []
+  },
+  "tikisun": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisun-v1.0.0/tikisun-1.0.0.tikijuego",
+    "sha256": "049837442bd2e551d43cfb6157cd5ee33c751fc99fd4c4242b774cfbbbab7a15",
+    "peso": 15450671,
+    "publicado": "2026-12-30T19:21:12.465Z",
+    "estreno": "2026-12-30T19:21:12.465Z",
+    "nombre": "Tiki Sun",
+    "texto": "El Sol arde en medio del Sistema Solar: cada regalo lanza el poder de un planeta y los países lo hielan zona a zona, hasta cubrirlo entero con su bandera.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisun-v1.0.0/portada-tikisun-1.0.0.jpg",
+    "filtros": {
+      "clase": "conquista",
+      "paises": "si",
+      "comentar": "elige",
+      "seguir": true,
+      "compartir": true,
+      "alias": "sol espacio planetas hielo agua sistema solar sun"
+    },
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisun-v1.0.0/portada-tikisun-1.0.0.webm",
+    "datosViejos": []
   }
 }
