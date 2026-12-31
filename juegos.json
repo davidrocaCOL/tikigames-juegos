@@ -558,5 +558,26 @@
     },
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikisun-v1.0.0/portada-tikisun-1.0.0.webm",
     "datosViejos": []
+  },
+  "tikispells": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikispells-v1.0.0/tikispells-1.0.0.tikijuego",
+    "sha256": "e504516323536c8993d97b35c4d64a605158b72a54fdb4b4bec21cfe4c46e7b2",
+    "peso": 91488677,
+    "publicado": "2026-12-31T08:18:28.079Z",
+    "estreno": "2026-12-31T08:18:28.079Z",
+    "nombre": "Tiki Spells",
+    "texto": "El Sol contra la Luna: miles de magos y criaturas de piedra, cristal y luz pelean hasta que cae un santuario.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikispells-v1.0.0/portada-tikispells-1.0.0.jpg",
+    "filtros": {
+      "clase": "batallas",
+      "paises": "opcional",
+      "comentar": "elige",
+      "seguir": true,
+      "compartir": true,
+      "alias": "magia magos hechizos varitas sol luna rayos coloso guerra spell magic"
+    },
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikispells-v1.0.0/portada-tikispells-1.0.0.webm",
+    "datosViejos": []
   }
 }
