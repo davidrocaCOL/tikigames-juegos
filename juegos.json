@@ -579,5 +579,26 @@
     },
     "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikispells-v1.0.0/portada-tikispells-1.0.0.webm",
     "datosViejos": []
+  },
+  "tikimoonvs": {
+    "version": "1.0.0",
+    "url": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoonvs-v1.0.0/tikimoonvs-1.0.0.tikijuego",
+    "sha256": "953a8b6383a4c41342cb7d5e5b147ff2e169bb0298bf2a8812b9eae2c3e09a34",
+    "peso": 12727335,
+    "publicado": "2026-12-31T11:02:33.104Z",
+    "estreno": "2026-12-31T11:02:33.105Z",
+    "nombre": "Tiki Moon VS",
+    "texto": "Todos contra todos por la Luna: cada persona la conquista a punta de regalos y la llena con su foto de perfil. Quien la tenga entera tiene que aguantar 60 segundos bajo su cúpula.",
+    "portada": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoonvs-v1.0.0/portada-tikimoonvs-1.0.0.jpg",
+    "filtros": {
+      "clase": "conquista",
+      "paises": "no",
+      "comentar": "no",
+      "seguir": true,
+      "compartir": true,
+      "alias": "luna espacio versus todos contra todos fotos"
+    },
+    "video": "https://github.com/davidrocaCOL/tikigames-juegos/releases/download/tikimoonvs-v1.0.0/portada-tikimoonvs-1.0.0.webm",
+    "datosViejos": []
   }
 }
